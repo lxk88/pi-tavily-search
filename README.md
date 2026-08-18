@@ -111,3 +111,7 @@ git clone https://github.com/lxk88/pi-tavily-search.git ~/.pi/agent/extensions/t
 ```
 
 See pi's `docs/packages.md` for package sources and scopes.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
