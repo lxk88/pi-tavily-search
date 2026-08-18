@@ -1,0 +1,13 @@
+{
+	"name": "pi-tavily-search",
+	"version": "0.1.0",
+	"description": "Tavily web search and page extraction as built-in tools for the pi coding agent",
+	"keywords": ["pi", "pi-extension", "tavily", "web-search"],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lxk88/pi-tavily-search.git"
+	},
+	"pi": {
+		"extensions": ["./index.ts"]
+	}
+}
