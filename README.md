@@ -95,13 +95,19 @@ Environment overrides: `TAVILY_API_KEY`, `TAVILY_BASE_URL` (proxy or self-hosted
 - `index.ts` — tool registration, output formatting, TUI renderers, `/tavily` command
 - `tavily.ts` — config resolution, HTTP client, cache, error mapping
 
-## Sharing it
+## Install elsewhere
 
-To distribute, publish this directory as a pi package (`pi install npm:<name>` /
-`git:<repo>`) with a `package.json` containing:
+The repo doubles as a pi package (`package.json` declares `pi.extensions`), so on another
+machine:
 
-```json
-{ "name": "pi-tavily-search", "version": "0.1.0", "pi": { "extensions": ["./index.ts"] } }
+```
+pi install git:github.com/lxk88/pi-tavily-search
 ```
 
-See pi's `docs/packages.md`.
+Or clone it straight into the extensions directory:
+
+```
+git clone https://github.com/lxk88/pi-tavily-search.git ~/.pi/agent/extensions/tavily-search
+```
+
+See pi's `docs/packages.md` for package sources and scopes.
